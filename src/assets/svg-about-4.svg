@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="ui-monospace, monospace">
-  <!-- About 04 — What's next: the climb -->
+  <!-- About 04 — Where I'm headed: the climb -->
 
   <!-- stars -->
   <circle cx="40"  cy="50"  r="2"   fill="#E2E8F0" opacity="0.5"/>
@@ -23,19 +23,16 @@
   <!-- milestones -->
   <circle cx="230" cy="330" r="6" fill="#0A0A0F" stroke="#A7F3D0" stroke-width="2"/>
   <rect x="244" y="319" width="74" height="22" rx="11" fill="#12121A" stroke="#2d2d4e"/>
-  <text x="281" y="334" text-anchor="middle" font-size="10" fill="#A7F3D0">harder DSA</text>
+  <text x="281" y="334" text-anchor="middle" font-size="10" fill="#A7F3D0">daily DSA</text>
 
   <circle cx="120" cy="290" r="6" fill="#0A0A0F" stroke="#A7F3D0" stroke-width="2"/>
   <rect x="24" y="279" width="84" height="22" rx="11" fill="#12121A" stroke="#2d2d4e"/>
-  <text x="66" y="294" text-anchor="middle" font-size="10" fill="#A7F3D0">AI/ML depth</text>
-
-  <circle cx="240" cy="250" r="6" fill="#0A0A0F" stroke="#8ECAE6" stroke-width="2"/>
-  <rect x="254" y="239" width="96" height="22" rx="11" fill="#12121A" stroke="#2d2d4e"/>
-  <text x="302" y="254" text-anchor="middle" font-size="10" fill="#8ECAE6">2027 SWE intern</text>
+  <text x="66" y="294" text-anchor="middle" font-size="10" fill="#A7F3D0">weekly dev</text>
 
   <!-- summit flag -->
   <line x1="196" y1="126" x2="196" y2="84" stroke="#94A3B8" stroke-width="2"/>
   <path d="M196,84 L226,94 L196,104 Z" fill="#A7F3D0"/>
+  <text x="196" y="74" text-anchor="middle" font-size="12" fill="#A7F3D0">Google SDE</text>
 
   <!-- climber -->
   <circle cx="170" cy="198" r="7" fill="#FDBCB4"/>

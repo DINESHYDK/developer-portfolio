@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="ui-monospace, monospace">
-  <!-- About 03 — Experience: internship desk + badge -->
+  <!-- About 03 — The Accenture call: selection email + badge -->
 
   <circle cx="30"  cy="60"  r="2.5" fill="#8ECAE6" opacity="0.35"/>
   <circle cx="200" cy="36"  r="2"   fill="#A7F3D0" opacity="0.30"/>
@@ -13,18 +13,18 @@
   <!-- monitor -->
   <rect x="36" y="134" width="220" height="146" rx="8" fill="#12121A" stroke="#2d2d4e" stroke-width="2"/>
   <rect x="48" y="146" width="196" height="16" rx="3" fill="#1a1a2e"/>
-  <text x="56" y="158" font-size="9" fill="#94A3B8">sprint board</text>
-  <!-- kanban columns -->
-  <text x="56"  y="180" font-size="8" fill="#94A3B8">todo</text>
-  <text x="122" y="180" font-size="8" fill="#94A3B8">doing</text>
-  <text x="188" y="180" font-size="8" fill="#94A3B8">done</text>
-  <rect x="54"  y="186" width="56" height="18" rx="3" fill="#1a1a2e" stroke="#2d2d4e"/>
-  <rect x="54"  y="210" width="56" height="18" rx="3" fill="#1a1a2e" stroke="#2d2d4e"/>
-  <rect x="120" y="186" width="56" height="18" rx="3" fill="#8ECAE6" opacity="0.25" stroke="#8ECAE6" stroke-opacity="0.6"/>
-  <rect x="186" y="186" width="52" height="18" rx="3" fill="#A7F3D0" opacity="0.2" stroke="#A7F3D0" stroke-opacity="0.6"/>
-  <rect x="186" y="210" width="52" height="18" rx="3" fill="#A7F3D0" opacity="0.2" stroke="#A7F3D0" stroke-opacity="0.6"/>
-  <rect x="186" y="234" width="52" height="18" rx="3" fill="#A7F3D0" opacity="0.2" stroke="#A7F3D0" stroke-opacity="0.6"/>
-  <path d="M206,243 l4,4 l8,-9" fill="none" stroke="#A7F3D0" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="56" y="158" font-size="9" fill="#94A3B8">inbox (1)</text>
+  <!-- selection email -->
+  <circle cx="66" cy="184" r="9" fill="#A7F3D0" opacity="0.2"/>
+  <text x="66" y="188" text-anchor="middle" font-size="10" fill="#A7F3D0">A</text>
+  <text x="82" y="181" font-size="10" fill="#E2E8F0">Accenture</text>
+  <text x="82" y="194" font-size="9" fill="#94A3B8">Elite Engineer intern</text>
+  <line x1="54" y1="204" x2="238" y2="204" stroke="#2d2d4e" stroke-width="1.2"/>
+  <rect x="56" y="214" width="150" height="5" rx="2.5" fill="#2d2d4e"/>
+  <rect x="56" y="225" width="118" height="5" rx="2.5" fill="#2d2d4e"/>
+  <rect x="56" y="240" width="92" height="24" rx="5" fill="#A7F3D0" fill-opacity="0.15" stroke="#A7F3D0" stroke-opacity="0.6"/>
+  <path d="M66,252 l4,4 l8,-9" fill="none" stroke="#A7F3D0" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="86" y="256" font-size="10" fill="#A7F3D0">selected</text>
   <rect x="134" y="280" width="24" height="34" fill="#2d2d4e"/>
   <rect x="104" y="314" width="84" height="16" rx="4" fill="#2d2d4e"/>
 

@@ -47,18 +47,20 @@ Page order: Hero → About → Skills → Projects → Coding Stats (lazy) → C
 - Files are mixed LF/CRLF. Multi-line PowerShell `.Replace()` often misses; use the edit tool.
 - `npm run lint` has 4 problems that already existed before the redesign branch (codeforces-view `any`, limelight-nav setState in effect, orbit-card `Date.now()` in render, project-modal deps warning).
 
-## Done on `redesign/ux-polish` (not merged yet)
+## Done on `about-story` (not merged yet)
+
+- Branched from `3cff79f`. Dinesh rejected the later restyle on `redesign/ux-polish` (cursor, splash, fonts, skills and projects layouts). Do not bring those style changes back without asking.
 
 - Removed dead components, duplicate SVGs, an old resume copy and old notes files.
 - Consistent names, stats, resume link, footer `#hero` link, terminal email/skills.
 - A11y: modal dialog + focus trap, keyboard access for projects and ID card, focus rings, reduced motion, contrast.
-- About rebuilt: 4 short blocks, new SVGs, no scroll-jacking.
+- About: one story in 4 steps (Andhra to Dhanbad, what keeps me going, Accenture, Google SDE goal), new SVGs, no scroll-jacking.
 - First-pass copy for projects and subtitles.
 - Visual redesign plan written: `docs/VISUAL-REDESIGN-PLAN.md` (not implemented).
 
 ## Open items
 
-- [ ] About placeholders in `src/data/about.ts`: hometown, childhood line, Accenture dates/team/work.
+- [ ] About (`src/data/about.ts`): Dinesh rewrites the DRAFT lines and adds how the Accenture selection happened.
 - [ ] Antigravity: Dinesh's project, or Google's IDE? (`skills.ts` lists it as a tool.)
 - [ ] Confirm `twitter.com/dineshydk` is his.
 - [ ] Confirm the Web3Forms key is real (it was labelled "TEMP PLACEHOLDER"). Test the contact form on the preview.

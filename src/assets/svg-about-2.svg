@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="ui-monospace, monospace">
-  <!-- About 02 — What I work on: product code on one side, contests on the other -->
+  <!-- About 02 — What keeps me going: the moment it finally works -->
 
   <circle cx="30"  cy="50"  r="2.5" fill="#A7F3D0" opacity="0.35"/>
   <circle cx="380" cy="40"  r="2"   fill="#8ECAE6" opacity="0.35"/>
@@ -40,9 +40,9 @@
   <text x="276" y="146" font-size="11" fill="#E2E8F0">A</text><text x="364" y="146" text-anchor="end" font-size="11" fill="#A7F3D0">AC</text>
   <text x="276" y="170" font-size="11" fill="#E2E8F0">B</text><text x="364" y="170" text-anchor="end" font-size="11" fill="#A7F3D0">AC</text>
   <text x="276" y="194" font-size="11" fill="#E2E8F0">C</text><text x="364" y="194" text-anchor="end" font-size="11" fill="#A7F3D0">AC</text>
-  <text x="276" y="218" font-size="11" fill="#E2E8F0">D</text><text x="364" y="218" text-anchor="end" font-size="11" fill="#FCA5A5">WA 2</text>
+  <text x="276" y="218" font-size="11" fill="#E2E8F0">D</text><text x="364" y="218" text-anchor="end" font-size="11"><tspan fill="#FCA5A5">WA WA </tspan><tspan fill="#A7F3D0">AC</tspan></text>
   <rect x="272" y="230" width="96" height="20" rx="4" fill="#A7F3D0" opacity="0.12"/>
-  <text x="320" y="244" text-anchor="middle" font-size="10" fill="#A7F3D0">rank 450</text>
+  <text x="320" y="244" text-anchor="middle" font-size="10" fill="#A7F3D0">it works!</text>
 
   <!-- rating line -->
   <line x1="40" y1="390" x2="370" y2="390" stroke="#2d2d4e" stroke-width="1.5"/>
