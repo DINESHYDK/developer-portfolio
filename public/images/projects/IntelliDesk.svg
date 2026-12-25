@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="ui-monospace, Menlo, Consolas, monospace">
+  <!-- IntelliDesk AI: emails in, sorted P1-P4 tickets out -->
+  <style>
+    .in{animation:in 6s linear infinite}.i2{animation-delay:-2s}.i3{animation-delay:-4s}
+    .flow{stroke-dasharray:4 10;animation:flow 1.6s linear infinite}
+    .core{animation:core 2s ease-in-out infinite}
+    .late{animation:late 1.6s ease-in-out infinite}
+    @keyframes in{0%{transform:translateX(-230px)}100%{transform:translateX(184px)}}
+    @keyframes flow{to{stroke-dashoffset:-28}}
+    @keyframes core{50%{opacity:.45}}
+    @keyframes late{50%{opacity:.35}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+      <linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26324A"/><stop offset="1" stop-color="#171A2A"/></linearGradient>
+    <g id="mail"><rect width="92" height="62" rx="8" fill="#DCEBF2"/><path d="M0,54 L36,28 H56 L92,54 V54 a8,8 0 0 1 -8,8 H8 a8,8 0 0 1 -8,-8Z" fill="#B7CEDA"/><path d="M4,5 L46,37 L88,5" fill="none" stroke="#5E8397" stroke-width="4" stroke-linejoin="round"/></g>
+  </defs>
+  <rect width="800" height="450" fill="#0A0A0F"/>
+  <!-- belt -->
+  <rect x="0" y="292" width="350" height="16" rx="4" fill="#2d2d4e"/>
+  <path class="flow" d="M0,300 H350" stroke="#8ECAE6" stroke-width="3" opacity=".6"/>
+  <g fill="#12121A" stroke="#2d2d4e" stroke-width="4"><circle cx="50" cy="322" r="11"/><circle cx="140" cy="322" r="11"/><circle cx="230" cy="322" r="11"/></g>
+  <g class="in"><use href="#mail" x="100" y="229"/></g>
+  <g class="in i2"><use href="#mail" x="100" y="229"/></g>
+  <g class="in i3"><use href="#mail" x="100" y="229"/></g>
+
+  <!-- sorter -->
+  <ellipse cx="375" cy="376" rx="122" ry="12" fill="#07070B"/>
+  <rect x="276" y="112" width="198" height="260" rx="24" fill="url(#box)" stroke="#3A4766" stroke-width="2"/>
+  <rect x="268" y="214" width="16" height="96" rx="6" fill="#07070B"/>
+  <rect x="300" y="138" width="150" height="104" rx="14" fill="#0A0A0F"/>
+  <path class="core" d="M375,152 C379,180 385,186 413,190 C385,194 379,200 375,228 C371,200 365,194 337,190 C365,186 371,180 375,152Z" fill="#8ECAE6"/>
+  <g stroke="#0A0A0F" stroke-width="7" stroke-linecap="round"><path d="M312,268 H438 M312,290 H438 M312,312 H438"/></g>
+  <circle class="core" cx="316" cy="344" r="6" fill="#A7F3D0"/><circle cx="336" cy="344" r="6" fill="#3A4766"/>
+
+  <!-- outputs -->
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path class="flow" d="M474,170 C510,170 510,92 546,92" stroke="#FCA5A5"/>
+    <path class="flow" d="M474,210 C510,210 510,180 546,180" stroke="#FDBA74"/>
+    <path class="flow" d="M474,250 C510,250 510,268 546,268" stroke="#8ECAE6"/>
+    <path class="flow" d="M474,290 C510,290 510,356 546,356" stroke="#A7F3D0"/>
+  </g>
+  <g fill="#161825" stroke="#2d2d4e" stroke-width="2">
+    <rect x="552" y="58" width="196" height="68" rx="12"/><rect x="552" y="146" width="196" height="68" rx="12"/>
+    <rect x="552" y="234" width="196" height="68" rx="12"/><rect x="552" y="322" width="196" height="68" rx="12"/>
+  </g>
+  <g font-size="20" font-weight="700" text-anchor="middle">
+    <rect x="566" y="74" width="48" height="36" rx="8" fill="#FCA5A5"/><text x="590" y="99" fill="#0A0A0F">P1</text>
+    <rect x="566" y="162" width="48" height="36" rx="8" fill="#FDBA74"/><text x="590" y="187" fill="#0A0A0F">P2</text>
+    <rect x="566" y="250" width="48" height="36" rx="8" fill="#8ECAE6"/><text x="590" y="275" fill="#0A0A0F">P3</text>
+    <rect x="566" y="338" width="48" height="36" rx="8" fill="#A7F3D0"/><text x="590" y="363" fill="#0A0A0F">P4</text>
+  </g>
+  <g stroke="#55627F" stroke-width="7" stroke-linecap="round">
+    <path d="M632,84 H700 M632,102 H676 M632,172 H716 M632,190 H684 M632,260 H706 M632,278 H664 M632,348 H690 M632,366 H716"/>
+  </g>
+  <circle class="late" cx="728" cy="84" r="7" fill="#FCA5A5"/>
+</svg>

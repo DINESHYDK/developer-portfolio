@@ -17,6 +17,7 @@ import {
 import { motion, AnimatePresence } from "framer-motion";
 import type { ContactFormData } from "@/types";
 import { sendContactMessage } from "@/services/contact-service";
+import PaperPlane from "@/components/illustrations/paper-plane";
 import { cn } from "@/utils/cn";
 import { haptic } from "@/utils/haptic";
 import { scrollBehavior } from "@/utils/scroll";
@@ -516,7 +517,7 @@ const ContactSection = () => {
   return (
     <motion.section
       id="contact"
-      className="py-20 px-6 bg-bg-surface"
+      className="py-20 px-6 bg-bg-surface overflow-x-clip"
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.08 }}
@@ -588,6 +589,14 @@ const ContactSection = () => {
         </div>
 
         {/* Tab Content */}
+        <div className="relative">
+        {activeTab === "contact" && (
+          <div className="absolute left-full top-6 hidden w-36 -translate-x-full pointer-events-none xl:block">
+            <PaperPlane
+              state={isLoading ? "sending" : isSuccess ? "sent" : "idle"}
+            />
+          </div>
+        )}
         <div className="max-w-2xl mx-auto overflow-x-hidden">
           <AnimatePresence mode="wait" custom={slideDir}>
             {activeTab === "contact" ? (
@@ -783,6 +792,7 @@ const ContactSection = () => {
               </motion.div>
             )}
           </AnimatePresence>
+        </div>
         </div>
       </div>
     </motion.section>

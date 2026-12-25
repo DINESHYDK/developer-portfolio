@@ -16,6 +16,8 @@ export interface Project {
   liveUrlLabel?: string;
   repoUrl?: string;
   imageUrl?: string;
+  /** Set when the image isn't a plain screenshot; defaults to the title */
+  imageAlt?: string;
   challenges?: string[];
   featured?: boolean;
 }

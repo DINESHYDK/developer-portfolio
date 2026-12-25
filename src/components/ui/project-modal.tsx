@@ -260,11 +260,19 @@ const ProjectModal = ({
                   )}
                 >
                   {/* Project Preview Image */}
-                  <div className="relative h-64 md:h-80 bg-gradient-to-br from-accent-primary/20 to-accent-secondary/10 flex items-center justify-center overflow-hidden">
+                  <div
+                    className={cn(
+                      "relative h-64 md:h-80 flex items-center justify-center overflow-hidden",
+                      // Illustrations share the page background, so they fill the frame
+                      currentProject.imageUrl?.endsWith(".svg")
+                        ? "bg-bg-primary"
+                        : "bg-gradient-to-br from-accent-primary/20 to-accent-secondary/10",
+                    )}
+                  >
                     {currentProject.imageUrl ? (
                       <LazyImage
                         src={currentProject.imageUrl}
-                        alt={currentProject.title}
+                        alt={currentProject.imageAlt ?? currentProject.title}
                         className="w-full h-full object-contain"
                       />
                     ) : (

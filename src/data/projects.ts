@@ -61,7 +61,9 @@ export const PROJECTS: Project[] = [
       "2nd place at an IIT (ISM) Dhanbad competition. Each team's agent connects to a debate server over WebSockets and argues in turns. Mine keeps the running transcript, and on its turn sends it to Google Gemini to write a counter-argument. Python asyncio lets it listen to the server and wait on Gemini at the same time.",
     tags: ["Python", "Asyncio", "Gemini AI", "WebSockets", "Pydantic", "AI"],
     repoUrl: "https://github.com/DINESHYDK/agent-slam",
-    imageUrl: undefined,
+    imageUrl: "/images/projects/AgentSlam.svg",
+    imageAlt:
+      "Illustration of two robots at podiums, taking turns to argue.",
     challenges: [
       "Handling the WebSocket stream and slow Gemini calls concurrently without missing a turn.",
       "Forcing Gemini to return valid JSON with Pydantic schemas, so a bad response couldn't crash the bot mid-match.",
@@ -80,7 +82,9 @@ export const PROJECTS: Project[] = [
       "Built at HackOdisha. IntelliDesk polls a support inbox over IMAP and sends each email to Gemini 2.5 Flash, which tags category, severity and sentiment. It embeds the email (768 dimensions) and checks Pinecone for near-duplicates before opening a ticket, then drafts a reply from the closest FAQ entries. The dashboard updates live and flags tickets close to breaching their P1–P4 SLA.",
     tags: ["Next.js", "Supabase", "Pinecone", "Gemini AI", "Vector DB", "AI"],
     repoUrl: "https://github.com/DINESHYDK/IntelliDesk-AI",
-    imageUrl: undefined,
+    imageUrl: "/images/projects/IntelliDesk.svg",
+    imageAlt:
+      "Illustration of emails entering a sorting machine and leaving as P1 to P4 tickets.",
     challenges: [
       "Choosing a cosine-similarity threshold that catches duplicate tickets without merging different issues.",
       "Grouping replies into the right thread from messy raw IMAP headers.",

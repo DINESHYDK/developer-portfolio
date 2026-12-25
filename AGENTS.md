@@ -58,6 +58,12 @@ Page order: Hero → About → Skills → Projects → Coding Stats (lazy) → C
 - First-pass copy for projects and subtitles.
 - Visual redesign plan written: `docs/VISUAL-REDESIGN-PLAN.md` (not implemented).
 
+## Illustrations (`illustrations` branch, on top of `about-story`)
+
+- `src/components/illustrations/`: hero graph search (md and up), paper plane beside the contact form (xl and up, flies off on a successful send), footer train.
+- `public/images/projects/AgentSlam.svg`, `IntelliDesk.svg`: project art. Motion lives inside the SVG files, as it does in `svg-about-*.svg`.
+- All motion stops for `prefers-reduced-motion`. Additions only: existing layout, fonts and colours stay as they are.
+
 ## Open items
 
 - [ ] About (`src/data/about.ts`): Dinesh rewrites the DRAFT lines and adds how the Accenture selection happened.
@@ -66,7 +72,7 @@ Page order: Hero → About → Skills → Projects → Coding Stats (lazy) → C
 - [ ] Confirm the Web3Forms key is real (it was labelled "TEMP PLACEHOLDER"). Test the contact form on the preview.
 - [ ] Before merging to `main`: make sure both env vars are set in Vercel (the repo no longer ships `.env.production`).
 - [ ] Decisions in `docs/VISUAL-REDESIGN-PLAN.md` (splash, cursor, skills layout, featured projects, fonts), then implement.
-- [ ] Screenshots for Agent SLAM and IntelliDesk AI.
+- [ ] Screenshots for Agent SLAM and IntelliDesk AI (they use SVG illustrations for now).
 - [ ] Dinesh's own pass over all copy (last step).
 
 ## Assets

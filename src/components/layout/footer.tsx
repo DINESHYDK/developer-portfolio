@@ -2,6 +2,7 @@ import { useRef, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Github, Linkedin, Mail, Twitter, ArrowUp } from "lucide-react";
 import { SITE_METADATA, FOOTER_LINKS } from "@/config/site-metadata";
+import TrainLine from "@/components/illustrations/train-line";
 import { cn } from "@/utils/cn";
 import { haptic } from "@/utils/haptic";
 import { scrollBehavior } from "@/utils/scroll";
@@ -359,8 +360,8 @@ const Footer = () => {
         </div>
       </div>
 
-      {/* Full-width divider — same 1px / white/5 as the top border-t on <footer> */}
-      <div className="h-px bg-white/5" />
+      {/* The track doubles as the full-width divider */}
+      <TrainLine />
 
       {/* ── YDK Spotlight ── */}
       <YdkSpotlight />

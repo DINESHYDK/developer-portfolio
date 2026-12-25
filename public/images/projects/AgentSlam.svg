@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="ui-monospace, Menlo, Consolas, monospace">
+  <!-- Agent SLAM: two bots debating in turns -->
+  <style>
+    .a,.b{animation:turn 6s ease-in-out infinite}
+    .b{animation-delay:-3s}
+    .eye{animation:blink 5s infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes turn{0%,42%{opacity:1}50%,92%{opacity:.22}100%{opacity:1}}
+    @keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="cy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B9E2F4"/><stop offset="1" stop-color="#5FA6C8"/></linearGradient>
+    <linearGradient id="mi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#CFFBE6"/><stop offset="1" stop-color="#6FCFA6"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="#0A0A0F"/>
+  <!-- stage lights -->
+  <polygon points="190,0 260,0 350,372 70,372" fill="#8ECAE6" opacity=".07"/>
+  <polygon points="540,0 610,0 730,372 450,372" fill="#A7F3D0" opacity=".07"/>
+  <!-- stage -->
+  <path d="M70,372 H730 L784,418 H16Z" fill="#161825"/><path d="M16,418 H784 V430 H16Z" fill="#2d2d4e"/>
+  <path d="M70,372 H730" stroke="#2d2d4e" stroke-width="2"/>
+  <ellipse cx="210" cy="386" rx="118" ry="11" fill="#0A0A0F"/>
+  <ellipse cx="590" cy="386" rx="118" ry="11" fill="#0A0A0F"/>
+
+  <!-- left bot (mine) -->
+  <path d="M210,176 V152" stroke="#5FA6C8" stroke-width="5"/><circle cx="210" cy="146" r="8" fill="#A7F3D0"/>
+  <rect x="150" y="174" width="120" height="88" rx="26" fill="url(#cy)"/>
+  <rect x="166" y="192" width="92" height="50" rx="18" fill="#0A0A0F"/>
+  <g class="eye"><circle cx="198" cy="214" r="8" fill="#8ECAE6"/><circle cx="232" cy="214" r="8" fill="#8ECAE6"/></g>
+  <path d="M204,230 q11,7 22,0" stroke="#8ECAE6" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <rect x="162" y="268" width="96" height="60" rx="16" fill="#41809E"/>
+  <!-- left podium -->
+  <path d="M136,300 H284 L268,384 H152Z" fill="#1a1a2e" stroke="#2d2d4e" stroke-width="2"/>
+  <path d="M130,290 H290 V304 H130Z" fill="#2d2d4e"/>
+  <circle cx="210" cy="342" r="19" fill="none" stroke="#8ECAE6" stroke-width="2"/>
+  <text x="210" y="348" text-anchor="middle" font-size="16" font-weight="700" fill="#8ECAE6">2</text>
+
+  <!-- right bot (rival) -->
+  <path d="M556,190 l-14,-24 M624,190 l14,-24" stroke="#4FA883" stroke-width="5" stroke-linecap="round"/>
+  <path d="M546,182 H634 L648,222 L634,262 H546 L532,222Z" fill="url(#mi)" stroke="#6FCFA6" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="550" y="200" width="80" height="32" rx="8" fill="#0A0A0F"/>
+  <g class="eye"><rect x="562" y="209" width="18" height="13" rx="3" fill="#A7F3D0"/><rect x="600" y="209" width="18" height="13" rx="3" fill="#A7F3D0"/></g>
+  <path d="M572,246 H608" stroke="#24624A" stroke-width="4" stroke-linecap="round"/>
+  <rect x="546" y="272" width="88" height="56" rx="10" fill="#3C8C6A"/>
+  <path d="M516,300 H664 L648,384 H532Z" fill="#1a1a2e" stroke="#2d2d4e" stroke-width="2"/>
+  <path d="M510,290 H670 V304 H510Z" fill="#2d2d4e"/>
+  <path d="M572,342 h36 M590,324 v36" stroke="#A7F3D0" stroke-width="2" opacity=".7"/>
+
+  <!-- speech bubbles take turns -->
+  <g class="a">
+    <path d="M290,84 H448 a14,14 0 0 1 14,14 V142 a14,14 0 0 1 -14,14 H318 L288,178 L294,154 a14,14 0 0 1 -18,-12 V98 a14,14 0 0 1 14,-14Z" fill="#8ECAE6"/>
+    <path d="M298,106 H436 M298,121 H412 M298,136 H380" stroke="#0A0A0F" stroke-width="6" stroke-linecap="round" opacity=".65"/>
+  </g>
+  <g class="b">
+    <path d="M356,204 H496 a14,14 0 0 1 14,14 V226 L528,234 L510,246 V254 a14,14 0 0 1 -14,14 H356 a14,14 0 0 1 -14,-14 V218 a14,14 0 0 1 14,-14Z" fill="#A7F3D0"/>
+    <path d="M364,226 H488 M364,243 H450" stroke="#0A0A0F" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+  </g>
+</svg>

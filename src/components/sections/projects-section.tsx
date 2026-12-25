@@ -217,7 +217,7 @@ const FlowingMenuItem = ({
                 {project.imageUrl ? (
                   <LazyImage
                     src={project.imageUrl}
-                    alt={project.title}
+                    alt={project.imageAlt ?? project.title}
                     className="w-full h-full object-cover"
                   />
                 ) : (
@@ -433,7 +433,7 @@ const ProjectsSection = () => {
                   {project.imageUrl ? (
                     <LazyImage
                       src={project.imageUrl}
-                      alt={project.title}
+                      alt={project.imageAlt ?? project.title}
                       className="w-full h-full object-cover"
                     />
                   ) : (

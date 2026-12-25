@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="ui-monospace, monospace">
+  <style>.flow{animation:flow 1.5s linear infinite}@keyframes flow{to{stroke-dashoffset:-15}}.flag{animation:wave 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:left center}@keyframes wave{50%{transform:scaleX(.8) skewY(6deg)}}.bob{animation:bob 1.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-2.5px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
   <!-- About 01 — From Andhra to Dhanbad: the road from home to IIT (ISM) -->
 
   <!-- sky dots -->
@@ -12,7 +13,7 @@
   <path d="M62,372 C150,372 120,300 196,296 C268,292 300,250 252,196 C214,154 282,118 334,104"
         fill="none" stroke="#2d2d4e" stroke-width="14" stroke-linecap="round"/>
   <path d="M62,372 C150,372 120,300 196,296 C268,292 300,250 252,196 C214,154 282,118 334,104"
-        fill="none" stroke="#8ECAE6" stroke-width="2" stroke-dasharray="6 9" stroke-linecap="round" opacity="0.7"/>
+        fill="none" stroke="#8ECAE6" stroke-width="2" class="flow" stroke-dasharray="6 9" stroke-linecap="round" opacity="0.7"/>
 
   <!-- 1 · home -->
   <rect x="36" y="338" width="52" height="38" rx="3" fill="#12121A" stroke="#2d2d4e" stroke-width="2"/>
@@ -30,12 +31,15 @@
   <text x="196" y="322" text-anchor="middle" font-size="11" fill="#94A3B8">school</text>
 
   <!-- small figure walking the road -->
+  <g class="bob">
   <circle cx="128" cy="326" r="8" fill="#FDBCB4"/>
   <path d="M120,322 Q128,312 136,322" fill="#2C2C2C"/>
   <rect x="121" y="334" width="14" height="18" rx="5" fill="#2d2d4e"/>
   <rect x="133" y="336" width="9" height="12" rx="2" fill="#8ECAE6" opacity="0.8"/>
   <line x1="125" y1="352" x2="121" y2="364" stroke="#1a1a2e" stroke-width="4" stroke-linecap="round"/>
   <line x1="131" y1="352" x2="136" y2="363" stroke="#1a1a2e" stroke-width="4" stroke-linecap="round"/>
+
+  </g>
 
   <!-- 3 · JEE exam sheet -->
   <g transform="rotate(-6 252 196)">
@@ -57,6 +61,6 @@
   <rect x="368" y="102" width="6" height="30" fill="#12121A" stroke="#2d2d4e" stroke-width="1.2"/>
   <rect x="300" y="132" width="84" height="6" rx="1" fill="#2d2d4e"/>
   <line x1="342" y1="74" x2="342" y2="46" stroke="#94A3B8" stroke-width="1.6"/>
-  <path d="M342,46 L364,53 L342,60 Z" fill="#A7F3D0"/>
+  <path class="flag" d="M342,46 L364,53 L342,60 Z" fill="#A7F3D0"/>
   <text x="342" y="156" text-anchor="middle" font-size="11" fill="#8ECAE6">IIT (ISM)</text>
 </svg>
