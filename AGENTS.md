@@ -60,7 +60,7 @@ Page order: Hero → About → Skills → Projects → Coding Stats (lazy) → C
 
 ## Illustrations (`illustrations` branch, on top of `about-story`)
 
-- `src/components/illustrations/`: hero graph search (md and up), paper plane beside the contact form (xl and up, flies off on a successful send), footer train.
+- `src/components/illustrations/`: hero objects from his projects (`hero-objects.tsx` + `src/assets/hero-*.svg`; around the text on xl, a small row below it on smaller screens; Dinesh rejected an earlier graph animation here), paper plane beside the contact form (xl and up, flies off on a successful send), footer train.
 - `public/images/projects/AgentSlam.svg`, `IntelliDesk.svg`: project art. Motion lives inside the SVG files, as it does in `svg-about-*.svg`.
 - All motion stops for `prefers-reduced-motion`. Additions only: existing layout, fonts and colours stay as they are.
 

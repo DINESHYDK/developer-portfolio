@@ -224,53 +224,19 @@ kbd {
    Illustrations
    =========================== */
 
-/* Hero graph: an edge draws itself, then its node lights up, then both fade */
-.graph-edge {
-  fill: none;
-  stroke: var(--color-accent-primary);
-  stroke-width: 1.5;
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
-  opacity: 0;
-  animation: graph-edge 2.2s ease-out both;
+/* Hero objects, placed from the centre so they keep clear of the card and
+   text at any width. --x / --y are the object's top-left corner. */
+.hero-object {
+  position: absolute;
+  left: calc(50% + var(--x));
+  top: calc(50% + var(--y));
+  width: var(--w);
 }
 
-.graph-node {
-  fill: var(--color-accent-primary);
-  opacity: 0;
-  animation: graph-node 2.2s ease-out both;
-}
-
-.graph-start {
-  fill: var(--color-accent-secondary);
-}
-
-@keyframes graph-edge {
-  0% {
-    stroke-dashoffset: 1;
-    opacity: 0.6;
-  }
-  10%,
-  45% {
-    stroke-dashoffset: 0;
-    opacity: 0.6;
-  }
-  100% {
-    stroke-dashoffset: 0;
-    opacity: 0;
-  }
-}
-
-@keyframes graph-node {
-  0% {
-    opacity: 0;
-  }
-  8%,
-  50% {
-    opacity: 0.9;
-  }
-  100% {
-    opacity: 0;
+/* Short windows have no room between the navbar and the greeting */
+@media (max-height: 759px) {
+  .hero-object-top {
+    display: none;
   }
 }
 

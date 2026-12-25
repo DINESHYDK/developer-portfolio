@@ -2,7 +2,10 @@ import { ArrowDown, FileText } from "lucide-react";
 import { motion } from "framer-motion";
 import { SITE_METADATA } from "@/config/site-metadata";
 import { cn } from "@/utils/cn";
-import GraphSearch from "@/components/illustrations/graph-search";
+import {
+  HeroObjects,
+  HeroObjectStrip,
+} from "@/components/illustrations/hero-objects";
 import IdCard from "@/components/id-card/IdCard";
 import { haptic } from "@/utils/haptic";
 
@@ -40,7 +43,7 @@ const HeroSection = () => {
         <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-accent-secondary/5 rounded-full blur-3xl" />
       </div>
 
-      <GraphSearch />
+      <HeroObjects />
 
       {/* Two-column layout: Card (left) + Text (right) */}
       <div className="relative z-10 w-full max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-center gap-16 md:gap-24 py-8">
@@ -151,6 +154,8 @@ const HeroSection = () => {
               Resume
             </motion.a>
           </motion.div>
+
+          <HeroObjectStrip />
         </div>
       </div>
 

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 230">
+  <!-- Contest balloons: one for every accepted problem -->
+  <style>.a{animation:sway 6s ease-in-out infinite;transform-origin:56px 226px}.b{animation:sway 7s ease-in-out -2s infinite;transform-origin:56px 226px}@keyframes sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(3deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <g class="b"><path d="M80,124 Q72,170 56,226" fill="none" stroke="#5B6785" stroke-width="1.8"/>
+    <path d="M80,56 C100,56 108,72 106,88 C104,106 90,118 80,120 C70,118 56,106 54,88 C52,72 60,56 80,56Z" fill="#A7F3D0"/>
+    <path d="M80,56 C100,56 108,72 106,88 C104,106 90,118 80,120 C92,106 98,78 80,56Z" fill="#6FCFA6"/><path d="M75,126 L80,119 L85,126Z" fill="#6FCFA6"/>
+    <text x="76" y="95" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="20" font-weight="700" fill="#0A0A0F">B</text></g>
+  <g class="a"><path d="M38,92 Q36,150 56,226" fill="none" stroke="#5B6785" stroke-width="1.8"/>
+    <path d="M38,6 C62,6 72,26 69,46 C66,68 50,84 38,86 C26,84 10,68 7,46 C4,26 14,6 38,6Z" fill="#8ECAE6"/>
+    <path d="M38,6 C62,6 72,26 69,46 C66,68 50,84 38,86 C54,68 62,34 38,6Z" fill="#5FA6C8"/><path d="M32,93 L38,85 L44,93Z" fill="#5FA6C8"/>
+    <path d="M18,38 Q19,24 28,18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <text x="34" y="56" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="26" font-weight="700" fill="#0A0A0F">A</text></g>
+</svg>

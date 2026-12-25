@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 226">
+  <!-- Rubik's Cube Solver: scrambled, solved, repeat -->
+  <style>.s{animation:solve 11s ease-in-out infinite both}@keyframes solve{0%,20%{fill:var(--s)}34%,80%{fill:var(--f)}92%,100%{fill:var(--s)}}.f{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <ellipse cx="100" cy="214" rx="66" ry="7" fill="#06060A"/>
+  <g class="f">
+    <polygon points="100.0,20.0 177.9,65.0 100.0,110.0 22.1,65.0" fill="#0A0A0F" stroke="#0A0A0F" stroke-width="7" stroke-linejoin="round"/>
+    <polygon class="s" points="100.0,23.9 119.2,35.0 100.0,46.1 80.8,35.0" fill="#F4F9FC" stroke-linejoin="round" style="--s:#A7F3D0;--f:#F4F9FC;animation-delay:0.00s"/>
+    <polygon class="s" points="126.0,38.9 145.2,50.0 126.0,61.1 106.8,50.0" fill="#F4F9FC" stroke-linejoin="round" style="--s:#8ECAE6;--f:#F4F9FC;animation-delay:0.49s"/>
+    <polygon class="s" points="152.0,53.9 171.2,65.0 152.0,76.1 132.7,65.0" fill="#F4F9FC" stroke-linejoin="round" style="--s:#FEE440;--f:#F4F9FC;animation-delay:0.98s"/>
+    <polygon class="s" points="74.0,38.9 93.2,50.0 74.0,61.1 54.8,50.0" fill="#F4F9FC" stroke-linejoin="round" style="--s:#C4B5FD;--f:#F4F9FC;animation-delay:1.47s"/>
+    <polygon class="s" points="100.0,53.9 119.2,65.0 100.0,76.1 80.8,65.0" fill="#F4F9FC" stroke-linejoin="round" style="--s:#F4F9FC;--f:#F4F9FC;animation-delay:0.07s"/>
+    <polygon class="s" points="126.0,68.9 145.2,80.0 126.0,91.1 106.8,80.0" fill="#F4F9FC" stroke-linejoin="round" style="--s:#F4F9FC;--f:#F4F9FC;animation-delay:0.56s"/>
+    <polygon class="s" points="48.0,53.9 67.3,65.0 48.0,76.1 28.8,65.0" fill="#F4F9FC" stroke-linejoin="round" style="--s:#F4F9FC;--f:#F4F9FC;animation-delay:1.05s"/>
+    <polygon class="s" points="74.0,68.9 93.2,80.0 74.0,91.1 54.8,80.0" fill="#F4F9FC" stroke-linejoin="round" style="--s:#FCA5A5;--f:#F4F9FC;animation-delay:1.54s"/>
+    <polygon class="s" points="100.0,83.9 119.2,95.0 100.0,106.1 80.8,95.0" fill="#F4F9FC" stroke-linejoin="round" style="--s:#F4F9FC;--f:#F4F9FC;animation-delay:0.14s"/>
+    <polygon points="22.1,65.0 100.0,110.0 100.0,200.0 22.1,155.0" fill="#0A0A0F" stroke="#0A0A0F" stroke-width="7" stroke-linejoin="round"/>
+    <polygon class="s" points="25.4,70.8 44.7,82.0 44.7,104.2 25.4,93.0" fill="#8ECAE6" stroke-linejoin="round" style="--s:#A7F3D0;--f:#8ECAE6;animation-delay:0.63s"/>
+    <polygon class="s" points="51.4,85.8 70.6,97.0 70.6,119.2 51.4,108.1" fill="#8ECAE6" stroke-linejoin="round" style="--s:#FCA5A5;--f:#8ECAE6;animation-delay:1.12s"/>
+    <polygon class="s" points="77.4,100.8 96.6,111.9 96.6,134.2 77.4,123.1" fill="#8ECAE6" stroke-linejoin="round" style="--s:#F4F9FC;--f:#8ECAE6;animation-delay:1.61s"/>
+    <polygon class="s" points="25.4,100.8 44.7,111.9 44.7,134.2 25.4,123.1" fill="#8ECAE6" stroke-linejoin="round" style="--s:#FCA5A5;--f:#8ECAE6;animation-delay:0.21s"/>
+    <polygon class="s" points="51.4,115.8 70.6,126.9 70.6,149.2 51.4,138.1" fill="#8ECAE6" stroke-linejoin="round" style="--s:#8ECAE6;--f:#8ECAE6;animation-delay:0.70s"/>
+    <polygon class="s" points="77.4,130.8 96.6,141.9 96.6,164.2 77.4,153.1" fill="#8ECAE6" stroke-linejoin="round" style="--s:#8ECAE6;--f:#8ECAE6;animation-delay:1.19s"/>
+    <polygon class="s" points="25.4,130.8 44.7,141.9 44.7,164.2 25.4,153.1" fill="#8ECAE6" stroke-linejoin="round" style="--s:#F4F9FC;--f:#8ECAE6;animation-delay:1.68s"/>
+    <polygon class="s" points="51.4,145.8 70.6,156.9 70.6,179.2 51.4,168.1" fill="#8ECAE6" stroke-linejoin="round" style="--s:#F4F9FC;--f:#8ECAE6;animation-delay:0.28s"/>
+    <polygon class="s" points="77.4,160.8 96.6,171.9 96.6,194.1 77.4,183.1" fill="#8ECAE6" stroke-linejoin="round" style="--s:#FEE440;--f:#8ECAE6;animation-delay:0.77s"/>
+    <polygon points="22.1,65.0 100.0,110.0 100.0,200.0 22.1,155.0" fill="#0A0A0F" opacity="0.08"/>
+    <polygon points="100.0,110.0 177.9,65.0 177.9,155.0 100.0,200.0" fill="#0A0A0F" stroke="#0A0A0F" stroke-width="7" stroke-linejoin="round"/>
+    <polygon class="s" points="103.4,112.0 122.6,100.8 122.6,123.0 103.4,134.2" fill="#A7F3D0" stroke-linejoin="round" style="--s:#FEE440;--f:#A7F3D0;animation-delay:1.26s"/>
+    <polygon class="s" points="129.4,97.0 148.6,85.8 148.6,108.0 129.4,119.2" fill="#A7F3D0" stroke-linejoin="round" style="--s:#F4F9FC;--f:#A7F3D0;animation-delay:1.75s"/>
+    <polygon class="s" points="155.3,82.0 174.6,70.8 174.6,93.0 155.3,104.2" fill="#A7F3D0" stroke-linejoin="round" style="--s:#8ECAE6;--f:#A7F3D0;animation-delay:0.35s"/>
+    <polygon class="s" points="103.4,141.9 122.6,130.8 122.6,153.1 103.4,164.2" fill="#A7F3D0" stroke-linejoin="round" style="--s:#F4F9FC;--f:#A7F3D0;animation-delay:0.84s"/>
+    <polygon class="s" points="129.4,127.0 148.6,115.8 148.6,138.1 129.4,149.2" fill="#A7F3D0" stroke-linejoin="round" style="--s:#A7F3D0;--f:#A7F3D0;animation-delay:1.33s"/>
+    <polygon class="s" points="155.3,112.0 174.6,100.8 174.6,123.0 155.3,134.2" fill="#A7F3D0" stroke-linejoin="round" style="--s:#FCA5A5;--f:#A7F3D0;animation-delay:1.82s"/>
+    <polygon class="s" points="103.4,171.9 122.6,160.8 122.6,183.1 103.4,194.2" fill="#A7F3D0" stroke-linejoin="round" style="--s:#FEE440;--f:#A7F3D0;animation-delay:0.42s"/>
+    <polygon class="s" points="129.4,156.9 148.6,145.8 148.6,168.1 129.4,179.2" fill="#A7F3D0" stroke-linejoin="round" style="--s:#F4F9FC;--f:#A7F3D0;animation-delay:0.91s"/>
+    <polygon class="s" points="155.3,141.9 174.6,130.8 174.6,153.1 155.3,164.2" fill="#A7F3D0" stroke-linejoin="round" style="--s:#FCA5A5;--f:#A7F3D0;animation-delay:1.40s"/>
+    <polygon points="100.0,110.0 177.9,65.0 177.9,155.0 100.0,200.0" fill="#0A0A0F" opacity="0.22"/>
+  </g>
+</svg>
